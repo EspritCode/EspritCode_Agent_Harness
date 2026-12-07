@@ -1,12 +1,12 @@
 # EspritCode Agent
 
-<p align="center">
-  <img src="docs/img/webui-carousel.gif" alt="EspritCode Agent WebUI" width="800"/>
-</p>
-
 **EspritCode Agent** est un agent IA open source, **auto-hébergé** et **multi-providers**, écrit en Python.
 Il ne s'utilise plus dans un terminal plein écran : c'est un **service** qui tourne en continu et que vous
 joignez depuis une **WebUI**, une **API compatible OpenAI**, **Telegram** ou votre propre code Python.
+
+<p align="center">
+  <img src="docs/img/webui-carousel.gif" alt="EspritCode Agent WebUI" width="800"/>
+</p>
 
 Il lit et écrit des fichiers, exécute des commandes (avec votre confirmation), cherche sur le web, garde une
 mémoire à long terme, lance des sous-agents et exécute des tâches planifiées.
