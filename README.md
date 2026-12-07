@@ -1,11 +1,7 @@
 # EspritCode Agent
 
 <p align="center">
-  <img src="docs/img/webui-clair.png" alt="EspritCode Agent WebUI Clair" width="48%"/>
-  <img src="docs/img/webui-dark.png" alt="EspritCode Agent WebUI Sombre" width="48%"/>
-</p>
-<p align="center">
-  <img src="docs/img/webui-sombre.png" alt="EspritCode Agent WebUI Sombre" width="48%"/>
+  <img src="docs/img/webui-carousel.gif" alt="EspritCode Agent WebUI" width="800"/>
 </p>
 
 **EspritCode Agent** est un agent IA open source, **auto-hébergé** et **multi-providers**, écrit en Python.
