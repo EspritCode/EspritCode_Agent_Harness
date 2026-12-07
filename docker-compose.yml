@@ -1,0 +1,14 @@
+services:
+  optimusai:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      OPTIMUSAI_API_TOKEN: ${OPTIMUSAI_API_TOKEN:?définissez OPTIMUSAI_API_TOKEN dans .env}
+    ports:
+      - "127.0.0.1:8765:8765"   # exposé uniquement en local ; placez un reverse proxy TLS devant si besoin
+    volumes:
+      - optimusai-data:/home/optimus/.optimusai
+
+volumes:
+  optimusai-data:

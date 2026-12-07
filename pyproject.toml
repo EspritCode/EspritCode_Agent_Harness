@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "optimusai"
+version = "1.0.0"
+description = "Agent IA open source, auto-hébergé et multi-providers (Claude, OpenAI, Mistral, Gemini, Ollama, llama.cpp...)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "EspritCode" }]
+keywords = ["ai", "agent", "llm", "coding-agent", "self-hosted", "telegram"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "httpx>=0.27",
+    "aiohttp>=3.9",
+    "croniter>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23"]
+
+[project.scripts]
+optimusai = "optimusai.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["optimusai"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
